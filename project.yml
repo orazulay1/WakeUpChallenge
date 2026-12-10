@@ -1,0 +1,17 @@
+name: WakeUpChallenge
+options:
+  bundleIdPrefix: com.orazulay1
+  deploymentTarget:
+    iOS: "26.1"
+targets:
+  WakeUpChallenge:
+    type: application
+    platform: iOS
+    sources:
+      - WakeUpChallenge
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.orazulay1.wakeupchallenge
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
